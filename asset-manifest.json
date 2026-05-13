@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/ai-pro/static/css/main.47416b08.css",
+    "main.js": "/ai-pro/static/js/main.0beb4119.js",
+    "index.html": "/ai-pro/index.html",
+    "main.47416b08.css.map": "/ai-pro/static/css/main.47416b08.css.map",
+    "main.0beb4119.js.map": "/ai-pro/static/js/main.0beb4119.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.47416b08.css",
+    "static/js/main.0beb4119.js"
+  ]
+}
