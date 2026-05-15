@@ -10,12 +10,10 @@ export default function ChatInput({
 }) {
   const textareaRef = useRef(null);
 
-  // Auto-focus whenever a new subject is selected
   useEffect(() => {
     if (focusTrigger) textareaRef.current?.focus();
   }, [focusTrigger]);
 
-  // Auto-grow the textarea height
   useEffect(() => {
     const el = textareaRef.current;
     if (!el) return;
